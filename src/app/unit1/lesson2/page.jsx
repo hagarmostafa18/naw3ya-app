@@ -39,9 +39,9 @@ export default function LessonTwo() {
         </ul>
       </div>
 
-      {/* زرار التالي البرتقالي (مشروع الوحدة) */}
+      {/* زرار التالي البرتقالي - تم تعديله ليروح للوحدة الثانية الدرس الأول */}
       <div className="max-w-4xl mx-auto text-left mb-20">
-        <Link href="/unit1/project">
+        <Link href="/unit2/lesson1">
           <button className="bg-orange-600 hover:bg-orange-700 text-white py-3 px-10 rounded-2xl font-bold shadow-md transition-all">
             التالي: مشروع الوحدة ←
           </button>
@@ -59,9 +59,9 @@ export default function LessonTwo() {
           </Link>
         </div>
 
-        {/* زر التالي الأزرق: يوديكي لصفحة المشروع */}
+        {/* زر التالي الأزرق - تم تعديله أيضاً ليروح للوحدة الثانية الدرس الأول */}
         <div className="pointer-events-auto">
-          <Link href="/unit1/project">
+          <Link href="/unit2/lesson1">
             <button className="bg-blue-600 hover:bg-blue-700 text-white py-2 px-10 rounded-full font-bold shadow-lg transform hover:scale-105 transition-all font-sans">
               التالي →
             </button>

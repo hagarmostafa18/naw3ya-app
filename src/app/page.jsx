@@ -20,7 +20,8 @@ export default function HomePage() {
             استكشفي دروسك وتفاعلي مع المحتوى التعليمي بطريقة ممتعة ومبتكرة.
           </p>
           <div className="flex justify-center">
-            <Link href="/unit1">
+            {/* تعديل: جعل الزر يفتح الوحدة الثانية مباشرة */}
+            <Link href="/unit2/lesson1">
               <button className="bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-12 rounded-full shadow-2xl transform hover:scale-105 transition-all duration-300">
                 ابدئي التعلم الآن
               </button>
@@ -54,20 +55,19 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* أزرار التنقل الثابتة في الأسفل لضمان الترتيب */}
+      {/* أزرار التنقل الثابتة في الأسفل */}
       <div className="fixed bottom-6 left-0 right-0 px-8 flex justify-between items-center z-50 pointer-events-none">
-        {/* زر السابق: معطل في الصفحة الرئيسية */}
         <div className="pointer-events-auto">
           <button className="bg-white/90 backdrop-blur-sm border border-gray-200 text-gray-400 py-2 px-8 rounded-full font-bold shadow-md cursor-not-allowed font-sans">
             ← السابق
           </button>
         </div>
 
-        {/* زر التالي: ينقلك لصفحة الوحدات */}
         <div className="pointer-events-auto">
-          <Link href="/unit1">
+          {/* تعديل: جعل زر التالي ينقل للوحدة الثانية الدرس الأول */}
+          <Link href="/unit2/lesson1">
             <button className="bg-blue-600 hover:bg-blue-700 text-white py-2 px-10 rounded-full font-bold shadow-lg transform hover:scale-105 transition-all flex items-center gap-2 font-sans">
-              التالي (الوحدات) →
+              التالي (بداية الوحدة 2) →
             </button>
           </Link>
         </div>
